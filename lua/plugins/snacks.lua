@@ -6,11 +6,11 @@ return {
         sources = {
           explorer = {
             hidden = true,
-            ignored = true,
+            ignored = false,
           },
           files = {
             hidden = true, -- show dotfiles in fuzzy finder
-            ignored = true, -- optional: show gitignored files
+            ignored = false, -- optional: show gitignored files
           },
         },
       },
